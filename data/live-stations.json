@@ -1,0 +1,376 @@
+{
+  "generatedAt": "2026-04-03T14:04:51.210Z",
+  "stationCount": 37,
+  "stations": [
+    {
+      "id": "Sainsbury's-gceyygyumz5b",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "10 Balloo Link",
+      "lat": 54.64539,
+      "lng": -5.67041,
+      "petrol": 150.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Sainsbury's-gcg384nx617g",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "10 Riverside Regional Centre",
+      "lat": 55.11966,
+      "lng": -6.67067,
+      "petrol": 150.9,
+      "diesel": 188.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Tesco-gcey9jk8kmu2",
+      "name": "Tesco TESCO",
+      "town": "100-150 York St Belfast",
+      "lat": 54.608991,
+      "lng": -5.926249,
+      "petrol": 149.9,
+      "diesel": 178.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcemwx8193rx",
+      "name": "Tesco TESCO",
+      "town": "2 Marlborough Retail Park Craigavon",
+      "lat": 54.445761,
+      "lng": -6.393979,
+      "petrol": 149.9,
+      "diesel": 178.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcg14msptve4",
+      "name": "Tesco TESCO",
+      "town": "21 Broad Rd Limavady",
+      "lat": 55.051061,
+      "lng": -6.926629,
+      "petrol": 150.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcet1mq58df2",
+      "name": "Tesco TESCO",
+      "town": "25a Castlewellan Road Banbridge",
+      "lat": 54.345861,
+      "lng": -6.264929,
+      "petrol": 150.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcex68s5hktr",
+      "name": "Tesco TESCO",
+      "town": "28 Castle Way Antrim",
+      "lat": 54.715201,
+      "lng": -6.212579,
+      "petrol": 150.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Sainsbury's-gceyf8wcf5ds",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "302 Airport Road West",
+      "lat": 54.62709,
+      "lng": -5.85734,
+      "petrol": 152.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Sainsbury's-gcewn005qhs4",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "5 Sprucefield Park",
+      "lat": 54.49277,
+      "lng": -6.06419,
+      "petrol": 153.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Asda-gcexrrxsjt5h",
+      "name": "Asda Asda",
+      "town": "Ballyclare",
+      "lat": 54.753845,
+      "lng": -5.99897,
+      "petrol": 152.9,
+      "diesel": 182.9,
+      "source": "Asda"
+    },
+    {
+      "id": "Asda-gcg81k9xve76",
+      "name": "Asda Asda Express",
+      "town": "Ballymena",
+      "lat": 54.869817,
+      "lng": -6.270892,
+      "petrol": 153.9,
+      "diesel": 185.9,
+      "source": "Asda"
+    },
+    {
+      "id": "Asda-gceyzn84ugbk",
+      "name": "Asda Asda",
+      "town": "Bangor",
+      "lat": 54.660222,
+      "lng": -5.668741,
+      "petrol": 149.7,
+      "diesel": 180.7,
+      "source": "Asda"
+    },
+    {
+      "id": "Tesco-gcenjc8tfhfp",
+      "name": "Tesco TESCO",
+      "town": "Beech Valley Dungannon",
+      "lat": 54.501441,
+      "lng": -6.777789,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcewnhhg6k72",
+      "name": "Tesco TESCO",
+      "town": "Bentrim Rd Lisburn",
+      "lat": 54.514741,
+      "lng": -6.057829,
+      "petrol": 149.9,
+      "diesel": 178.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcet15pv451m",
+      "name": "Tesco TESCO",
+      "town": "Bridgewater Retail Park Banbridge",
+      "lat": 54.333761,
+      "lng": -6.273449,
+      "petrol": 150.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Asda-gcg38edgghbm",
+      "name": "Asda Asda",
+      "town": "Coleraine",
+      "lat": 55.127318,
+      "lng": -6.653809,
+      "petrol": 148.7,
+      "diesel": 181.7,
+      "source": "Asda"
+    },
+    {
+      "id": "Asda-gceny991w6cu",
+      "name": "Asda Asda",
+      "town": "Cookstown",
+      "lat": 54.63502,
+      "lng": -6.74608,
+      "petrol": 151.7,
+      "diesel": 182.7,
+      "source": "Asda"
+    },
+    {
+      "id": "Asda-gcdt4k6t0278",
+      "name": "Asda Asda",
+      "town": "Enniskillen",
+      "lat": 54.3413,
+      "lng": -7.63324,
+      "petrol": 153.7,
+      "diesel": 185.7,
+      "source": "Asda"
+    },
+    {
+      "id": "Sainsbury's-gcewxbqt8q3m",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "Falls Road",
+      "lat": 54.58243,
+      "lng": -5.97861,
+      "petrol": 153.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Tesco-gcez03d5suj1",
+      "name": "Tesco TESCO",
+      "town": "Jubilee Way Glengormley",
+      "lat": 54.676831,
+      "lng": -5.962619,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gceydxnpdk6f",
+      "name": "Tesco TESCO",
+      "town": "Knocknagoney Road Belfast",
+      "lat": 54.619841,
+      "lng": -5.858359,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcg81d29xn2d",
+      "name": "Tesco TESCO",
+      "town": "Larne Road Ballymena",
+      "lat": 54.856401,
+      "lng": -6.261219,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Sainsbury's-gcg8170zz218",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "Larne Road Link",
+      "lat": 54.86156,
+      "lng": -6.27185,
+      "petrol": 153.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Tesco-gcfbcfx158h6",
+      "name": "Tesco TESCO",
+      "town": "Lisnagelvin Shopping Centre Lisnagelvin Road Londonderry",
+      "lat": 54.989491,
+      "lng": -7.296139,
+      "petrol": 150.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcez78y2q4eh",
+      "name": "Tesco TESCO",
+      "town": "Minorca Place Carrickfergus",
+      "lat": 54.716091,
+      "lng": -5.813909,
+      "petrol": 150.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Asda-gceyw41jstg5",
+      "name": "Asda Asda",
+      "town": "Newtownards",
+      "lat": 54.59204,
+      "lng": -5.71132,
+      "petrol": 149.7,
+      "diesel": 180.7,
+      "source": "Asda"
+    },
+    {
+      "id": "Sainsbury's-gcenn5ffp9z4",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "Oaks Road",
+      "lat": 54.51314,
+      "lng": -6.76347,
+      "petrol": 153.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    },
+    {
+      "id": "Asda-gcdy9dgsrd7p",
+      "name": "Asda Asda",
+      "town": "Omagh",
+      "lat": 54.59587,
+      "lng": -7.31181,
+      "petrol": 154.9,
+      "diesel": 186.9,
+      "source": "Asda"
+    },
+    {
+      "id": "Tesco-gcenykg8yny8",
+      "name": "Tesco TESCO",
+      "town": "Orritor Rd Cookstown",
+      "lat": 54.650281,
+      "lng": -6.751519,
+      "petrol": 151.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Asda-gcemts6khuyy",
+      "name": "Asda Asda",
+      "town": "Portadown",
+      "lat": 54.426234,
+      "lng": -6.437165,
+      "petrol": 149.7,
+      "diesel": 182.7,
+      "source": "Asda"
+    },
+    {
+      "id": "Asda-gcdxyj9wh5qe",
+      "name": "Asda Asda",
+      "town": "Strabane",
+      "lat": 54.830803,
+      "lng": -7.471151,
+      "petrol": 154.9,
+      "diesel": 187.9,
+      "source": "Asda"
+    },
+    {
+      "id": "Tesco-gceyw92f23yh",
+      "name": "Tesco TESCO",
+      "town": "Tesco 1 Castlebawn Drive Newtownards",
+      "lat": 54.587341,
+      "lng": -5.689869,
+      "petrol": 145.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gceyymed79wm",
+      "name": "Tesco TESCO",
+      "town": "Tesco Garage Unit 19 Springhill Retail Park Bangor",
+      "lat": 54.654631,
+      "lng": -5.696939,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gcey368dnjvy",
+      "name": "Tesco TESCO",
+      "town": "Tesco Stores Ltd 170 Newtownbreda Road Belfast",
+      "lat": 54.550241,
+      "lng": -5.920679,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gceycnm8e7sh",
+      "name": "Tesco TESCO",
+      "town": "Tesco Stores Ltd Unit 1 Abbey Retail Park Church Road Newtownabbey",
+      "lat": 54.658461,
+      "lng": -5.924919,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Tesco-gceyzk1q91xy",
+      "name": "Tesco TESCO",
+      "town": "Unit 1 Bloomfield Shopping Centre South Circular Road Bangor",
+      "lat": 54.647121,
+      "lng": -5.656189,
+      "petrol": 149.9,
+      "diesel": 179.9,
+      "source": "Tesco"
+    },
+    {
+      "id": "Sainsbury's-gcey3t4xggbm",
+      "name": "Sainsbury's Sainsbury's",
+      "town": "Upper Galwally",
+      "lat": 54.56495,
+      "lng": -5.90705,
+      "petrol": 153.9,
+      "diesel": 186.9,
+      "source": "Sainsbury's"
+    }
+  ]
+}

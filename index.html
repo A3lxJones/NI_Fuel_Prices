@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northern Ireland Fuel Finder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <h1>Northern Ireland Fuel Prices</h1>
+        <p>
+          Enter your postcode to view nearby fuel stations, plus the cheapest and most expensive
+          prices nearby. The app tries live UK retailer feeds first, then falls back to local sample
+          data if needed.
+        </p>
+
+        <form id="postcode-form" class="form">
+          <label for="postcode">Postcode</label>
+          <div class="input-row">
+            <input id="postcode" name="postcode" placeholder="e.g. BT7 1NN" required />
+            <button type="submit">Find prices</button>
+          </div>
+        </form>
+
+        <p id="status" class="status" aria-live="polite"></p>
+        <p id="estimate-warning" class="estimate-warning hidden" aria-live="polite">
+          Some nearby stations do not publish live prices. Values marked <strong>~... (est.)</strong>
+          are estimated from nearby and regional live data, and may differ from pump prices.
+        </p>
+
+        <section id="summary" class="summary hidden" aria-live="polite">
+          <h2>Price summary nearby</h2>
+          <div class="summary-grid">
+            <article>
+              <h3>Cheapest Petrol</h3>
+              <p id="cheapest-petrol">-</p>
+            </article>
+            <article>
+              <h3>Most Expensive Petrol</h3>
+              <p id="priciest-petrol">-</p>
+            </article>
+            <article>
+              <h3>Cheapest Diesel</h3>
+              <p id="cheapest-diesel">-</p>
+            </article>
+            <article>
+              <h3>Most Expensive Diesel</h3>
+              <p id="priciest-diesel">-</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2>Nearby stations</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Station</th>
+                  <th>Town</th>
+                  <th>Location (lat, lng)</th>
+                  <th>Distance</th>
+                  <th>Petrol (p/L)</th>
+                  <th>Diesel (p/L)</th>
+                  <th>Source</th>
+                </tr>
+              </thead>
+              <tbody id="results-body">
+                <tr>
+                  <td colspan="7">No search yet.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

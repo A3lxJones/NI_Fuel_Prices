@@ -1,0 +1,7556 @@
+{
+  "generatedAt": "2026-04-03T14:04:55.180Z",
+  "stationCount": 755,
+  "stations": [
+    {
+      "id": "osm-node-12461069167",
+      "name": "Solo",
+      "town": "Aghalee",
+      "lat": 54.5197999,
+      "lng": -6.271633,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5189316138",
+      "name": "Eco",
+      "town": "Articlave",
+      "lat": 55.1454399,
+      "lng": -6.7714156,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-535335728",
+      "name": "Maxol",
+      "town": "Articlave",
+      "lat": 55.151826,
+      "lng": -6.7813509,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2395290462",
+      "name": "Solo",
+      "town": "Aughnacloy",
+      "lat": 54.4172772,
+      "lng": -6.9795586,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-832598686",
+      "name": "Texaco",
+      "town": "Bailieborough",
+      "lat": 53.9153758,
+      "lng": -6.9692421,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1902769095",
+      "name": "GreatGas",
+      "town": "Ballybofey",
+      "lat": 54.7958196,
+      "lng": -7.7910834,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9170587710",
+      "name": "Fuel Station",
+      "town": "Ballycastle",
+      "lat": 55.1996154,
+      "lng": -6.2599694,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1067608660",
+      "name": "Texaco",
+      "town": "Ballygowan",
+      "lat": 54.5015045,
+      "lng": -5.7925014,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10009033665",
+      "name": "Texaco",
+      "town": "Ballykelly",
+      "lat": 55.0444089,
+      "lng": -7.0187744,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9709741627",
+      "name": "ViVO",
+      "town": "Ballykinler",
+      "lat": 54.2580898,
+      "lng": -5.7992146,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-454045763",
+      "name": "Asda Express",
+      "town": "Ballymena",
+      "lat": 54.8697337,
+      "lng": -6.2712177,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3512520525",
+      "name": "BP",
+      "town": "Ballymena",
+      "lat": 54.8519676,
+      "lng": -6.3562557,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3512520524",
+      "name": "Maxol",
+      "town": "Ballymena",
+      "lat": 54.8518826,
+      "lng": -6.3535753,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5626831235",
+      "name": "Maxol",
+      "town": "Ballymena",
+      "lat": 54.8748597,
+      "lng": -6.2798935,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-228662249",
+      "name": "Sainsbury's",
+      "town": "Ballymena",
+      "lat": 54.8614416,
+      "lng": -6.2717016,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-453854130",
+      "name": "Tesco",
+      "town": "Ballymena",
+      "lat": 54.857119,
+      "lng": -6.2633444,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2364923514",
+      "name": "Circle K",
+      "town": "Ballymoney",
+      "lat": 55.070714,
+      "lng": -6.5036296,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2359446509",
+      "name": "Maxol",
+      "town": "Ballymoney",
+      "lat": 55.0801256,
+      "lng": -6.5248197,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12195446315",
+      "name": "Morrison's Garage",
+      "town": "Ballynahinch",
+      "lat": 54.4067767,
+      "lng": -5.8945095,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-175290267",
+      "name": "BP",
+      "town": "Banbridge",
+      "lat": 54.3544565,
+      "lng": -6.2585125,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-703177495",
+      "name": "Tesco",
+      "town": "Banbridge",
+      "lat": 54.3476349,
+      "lng": -6.2645103,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1074484160",
+      "name": "Tesco",
+      "town": "Banbridge",
+      "lat": 54.3298365,
+      "lng": -6.2834369,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-439765290",
+      "name": "Texaco",
+      "town": "Banbridge",
+      "lat": 54.3436904,
+      "lng": -6.24746,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-148688557",
+      "name": "Asda",
+      "town": "Bangor",
+      "lat": 54.6597929,
+      "lng": -5.6666234,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1478004321",
+      "name": "Solo Bangor",
+      "town": "Bangor",
+      "lat": 54.6477309,
+      "lng": -5.6869598,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-967200161",
+      "name": "Tesco",
+      "town": "Bangor",
+      "lat": 54.653569,
+      "lng": -5.6978893,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-668335139",
+      "name": "Blacks Road",
+      "town": "Belfast",
+      "lat": 54.5572356,
+      "lng": -5.9916142,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-344494525",
+      "name": "BP",
+      "town": "Belfast",
+      "lat": 54.6038403,
+      "lng": -5.8747193,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-344496149",
+      "name": "BP",
+      "town": "Belfast",
+      "lat": 54.5957793,
+      "lng": -5.8724387,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-668324287",
+      "name": "BP",
+      "town": "Belfast",
+      "lat": 54.566647,
+      "lng": -5.9712621,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-468706046",
+      "name": "Circle K",
+      "town": "Belfast",
+      "lat": 54.6029515,
+      "lng": -5.959338,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-616106313",
+      "name": "Circle K",
+      "town": "Belfast",
+      "lat": 54.5728797,
+      "lng": -5.9928259,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-429880037",
+      "name": "Fuel Station",
+      "town": "Belfast",
+      "lat": 54.6109103,
+      "lng": -5.9546742,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-560764784",
+      "name": "Madigans Court",
+      "town": "Belfast",
+      "lat": 54.642504,
+      "lng": -5.9350704,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-449535306",
+      "name": "Maxol",
+      "town": "Belfast",
+      "lat": 54.593877,
+      "lng": -5.8255405,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-663914712",
+      "name": "Maxol",
+      "town": "Belfast",
+      "lat": 54.5885076,
+      "lng": -5.9480307,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-516494929",
+      "name": "Maxol auto24",
+      "town": "Belfast",
+      "lat": 54.5795413,
+      "lng": -5.9795187,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-429314863",
+      "name": "Moor Park Filling Station",
+      "town": "Belfast",
+      "lat": 54.563835,
+      "lng": -6.0023367,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-604231698",
+      "name": "Rosetta Filling Station",
+      "town": "Belfast",
+      "lat": 54.5695108,
+      "lng": -5.914102,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-468741946",
+      "name": "Shankill Service Station",
+      "town": "Belfast",
+      "lat": 54.6033937,
+      "lng": -5.9428634,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4414026189",
+      "name": "Applegreen",
+      "town": "Boyle",
+      "lat": 53.9727887,
+      "lng": -8.3106004,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12953736290",
+      "name": "Stewarts Oil",
+      "town": "Boyle",
+      "lat": 53.9723678,
+      "lng": -8.3084878,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2471071510",
+      "name": "Texaco",
+      "town": "Boyle",
+      "lat": 53.966248,
+      "lng": -8.301973,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13229958332",
+      "name": "Maxol",
+      "town": "Brocagh",
+      "lat": 54.5555468,
+      "lng": -6.6069929,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-523392711",
+      "name": "Circle K",
+      "town": "Carrickfergus",
+      "lat": 54.7276239,
+      "lng": -5.8060634,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2695130676",
+      "name": "Birdy's",
+      "town": "Carrickmacross",
+      "lat": 53.964481,
+      "lng": -6.7111156,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11368193503",
+      "name": "Deighan's Garage",
+      "town": "Carrickmacross",
+      "lat": 53.9738021,
+      "lng": -6.7096941,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-60140657",
+      "name": "Top",
+      "town": "Carrickmacross",
+      "lat": 53.9667401,
+      "lng": -6.7137243,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11362704068",
+      "name": "Top",
+      "town": "Carrickmacross",
+      "lat": 53.9806674,
+      "lng": -6.7178679,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5897454487",
+      "name": "Fuel Station",
+      "town": "Carrigallen",
+      "lat": 53.9769888,
+      "lng": -7.6460183,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12840878914",
+      "name": "Maxol",
+      "town": "Carrowdore",
+      "lat": 54.575333,
+      "lng": -5.5564179,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1487726833",
+      "name": "Tom Hunt",
+      "town": "Castlebaldwin",
+      "lat": 54.0800014,
+      "lng": -8.3774708,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9705621675",
+      "name": "Castleblayney Service Station",
+      "town": "Castleblayney",
+      "lat": 54.1231304,
+      "lng": -6.7443132,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11101668439",
+      "name": "Emo",
+      "town": "Castleblayney",
+      "lat": 54.1207006,
+      "lng": -6.7403068,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-345618548",
+      "name": "Oil4U",
+      "town": "Castleblayney",
+      "lat": 54.1181182,
+      "lng": -6.7503353,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11532687718",
+      "name": "Rooney's General Store",
+      "town": "Castleblayney",
+      "lat": 54.1496264,
+      "lng": -6.6906046,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-345644638",
+      "name": "Watters Maxol",
+      "town": "Castleblayney",
+      "lat": 54.1154206,
+      "lng": -6.7330267,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1087424291",
+      "name": "Lennon & Sons",
+      "town": "Castlewellan",
+      "lat": 54.2563171,
+      "lng": -5.9441445,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-252828951",
+      "name": "Texaco",
+      "town": "Cavan",
+      "lat": 53.9840346,
+      "lng": -7.3310853,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2444799843",
+      "name": "Top",
+      "town": "Cavan",
+      "lat": 53.9906943,
+      "lng": -7.3657109,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12873008805",
+      "name": "Clabby Filling Station",
+      "town": "Clabby",
+      "lat": 54.3989099,
+      "lng": -7.3671463,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2309768436",
+      "name": "Applegreen",
+      "town": "Clones",
+      "lat": 54.1803101,
+      "lng": -7.2281608,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2309768522",
+      "name": "Circle K",
+      "town": "Clones",
+      "lat": 54.1815553,
+      "lng": -7.2262631,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1298661021",
+      "name": "Fitzpatrick Fuels",
+      "town": "Clones",
+      "lat": 54.1933284,
+      "lng": -7.2566036,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-549637648",
+      "name": "Go",
+      "town": "Coleraine",
+      "lat": 55.1214922,
+      "lng": -6.675625,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2364875464",
+      "name": "Kilrea Service Station",
+      "town": "Coleraine",
+      "lat": 54.9528143,
+      "lng": -6.5638649,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9864449954",
+      "name": "Texaco",
+      "town": "Coleraine",
+      "lat": 55.1101009,
+      "lng": -6.6911492,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-252447544",
+      "name": "Asda",
+      "town": "Cookstown",
+      "lat": 54.6338067,
+      "lng": -6.745082,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-252421886",
+      "name": "Tesco",
+      "town": "Cookstown",
+      "lat": 54.6484536,
+      "lng": -6.7518985,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-556776676",
+      "name": "Broomhedge Service Station",
+      "town": "Craigavon",
+      "lat": 54.4982809,
+      "lng": -6.1532145,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-252713812",
+      "name": "Tesco",
+      "town": "Craigavon",
+      "lat": 54.4476256,
+      "lng": -6.3917183,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-689170502",
+      "name": "Maxol",
+      "town": "Crawfordsburn",
+      "lat": 54.6592368,
+      "lng": -5.7298697,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2392281406",
+      "name": "BP",
+      "town": "Crossgar",
+      "lat": 54.3990536,
+      "lng": -5.7639922,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-824899234",
+      "name": "Solo",
+      "town": "Crossgar",
+      "lat": 54.3974217,
+      "lng": -5.7604686,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1072668630",
+      "name": "Go Station",
+      "town": "Crumlin",
+      "lat": 54.6215757,
+      "lng": -6.2152537,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-375458699",
+      "name": "Maxol",
+      "town": "Crumlin",
+      "lat": 54.6210981,
+      "lng": -6.2147976,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13045916815",
+      "name": "Maxol",
+      "town": "Cullybackey",
+      "lat": 54.888515,
+      "lng": -6.3578142,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11536403275",
+      "name": "Centra",
+      "town": "Dervock",
+      "lat": 55.1231059,
+      "lng": -6.4676229,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1590702232",
+      "name": "Emo",
+      "town": "Donaghcloney",
+      "lat": 54.4200126,
+      "lng": -6.2605881,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13659212026",
+      "name": "Skea Filling Station",
+      "town": "Donaghmore",
+      "lat": 54.5458164,
+      "lng": -6.8364908,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042222697",
+      "name": "Emo",
+      "town": "Donegal",
+      "lat": 54.6560484,
+      "lng": -8.0963279,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8903765465",
+      "name": "Annacloy Filling Station",
+      "town": "Downpatrick",
+      "lat": 54.3615771,
+      "lng": -5.7651816,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-825355927",
+      "name": "College Filling Station",
+      "town": "Downpatrick",
+      "lat": 54.3250649,
+      "lng": -5.7192568,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-262082194",
+      "name": "Fuel Station",
+      "town": "Dromara",
+      "lat": 54.3774821,
+      "lng": -6.0167139,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1965474659",
+      "name": "Moundview Service Station",
+      "town": "Dromore",
+      "lat": 54.4162969,
+      "lng": -6.1440138,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-373095374",
+      "name": "Texaco",
+      "town": "Drumsna",
+      "lat": 53.9260635,
+      "lng": -8.0091141,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5339629009",
+      "name": "Applegreen",
+      "town": "Dundalk",
+      "lat": 54.0135249,
+      "lng": -6.4020704,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-632256557",
+      "name": "Applegreen",
+      "town": "Dundalk",
+      "lat": 53.9998979,
+      "lng": -6.4153063,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1051109070",
+      "name": "Applegreen",
+      "town": "Dundalk",
+      "lat": 53.9872459,
+      "lng": -6.3776398,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-565600534",
+      "name": "Brookville Service Station",
+      "town": "Dundalk",
+      "lat": 53.9950143,
+      "lng": -6.4174495,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-295272985",
+      "name": "Certa Dundalk",
+      "town": "Dundalk",
+      "lat": 53.9979657,
+      "lng": -6.4028006,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-490972569",
+      "name": "Top",
+      "town": "Dundonald",
+      "lat": 54.5933907,
+      "lng": -5.8117361,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-784044554",
+      "name": "CB Fuels",
+      "town": "Dunloy",
+      "lat": 55.0081447,
+      "lng": -6.41428,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-677329821",
+      "name": "Maxol",
+      "town": "Dunmurry",
+      "lat": 54.5528581,
+      "lng": -5.999434,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-957207722",
+      "name": "Maxol",
+      "town": "Eglinton",
+      "lat": 55.0311896,
+      "lng": -7.1845468,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13457946971",
+      "name": "Go Cloughoge",
+      "town": "Ellisholding, Newry",
+      "lat": 54.1506826,
+      "lng": -6.3483431,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11297922887",
+      "name": "Emo",
+      "town": "Emyvale",
+      "lat": 54.3397005,
+      "lng": -6.9595218,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3030147955",
+      "name": "Lilley's",
+      "town": "Enniskillen",
+      "lat": 54.3537685,
+      "lng": -7.6612765,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4077380006",
+      "name": "Maxol",
+      "town": "Enniskillen",
+      "lat": 54.333566,
+      "lng": -7.6634762,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-855153580",
+      "name": "Maxol Lakeside Service Station",
+      "town": "Enniskillen",
+      "lat": 54.3480646,
+      "lng": -7.6437253,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-745482746",
+      "name": "BP Petrol Station",
+      "town": "Garvagh",
+      "lat": 54.9851971,
+      "lng": -6.6861781,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8693201202",
+      "name": "Maxol",
+      "town": "Garvagh",
+      "lat": 54.9809078,
+      "lng": -6.6879937,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13191168858",
+      "name": "Go - Moyola Park Filling Station",
+      "town": "Glengormley",
+      "lat": 54.6740314,
+      "lng": -5.9636114,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-641901564",
+      "name": "Maxol",
+      "town": "Holywood",
+      "lat": 54.646588,
+      "lng": -5.8160573,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-683410088",
+      "name": "Fuel Station",
+      "town": "Killeavy",
+      "lat": 54.1410555,
+      "lng": -6.3607492,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6015093303",
+      "name": "Country Store",
+      "town": "Kiltyclogher",
+      "lat": 54.3564087,
+      "lng": -8.0382918,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11528047682",
+      "name": "Mack's Filling Station",
+      "town": "Kingscourt",
+      "lat": 53.9079838,
+      "lng": -6.8053289,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3522420631",
+      "name": "Glenarm Road Filling Station",
+      "town": "Larne",
+      "lat": 54.8571236,
+      "lng": -5.8103097,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-534846695",
+      "name": "Circle K",
+      "town": "Letterbreen",
+      "lat": 54.3092771,
+      "lng": -7.7338555,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2912471855",
+      "name": "Applegreen",
+      "town": "Letterkenny",
+      "lat": 54.9443046,
+      "lng": -7.6999841,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6491529412",
+      "name": "Certa",
+      "town": "Letterkenny",
+      "lat": 54.9560841,
+      "lng": -7.7081075,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11272482939",
+      "name": "Circle K",
+      "town": "Letterkenny",
+      "lat": 54.9522614,
+      "lng": -7.7249969,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13059351652",
+      "name": "Circle K",
+      "town": "Letterkenny",
+      "lat": 54.9770489,
+      "lng": -7.7255556,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042110812",
+      "name": "Texaco",
+      "town": "Letterkenny",
+      "lat": 54.9438837,
+      "lng": -7.6969269,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2545648418",
+      "name": "Circle K Express Lifford Letterkenny Rd",
+      "town": "Lifford",
+      "lat": 54.8335081,
+      "lng": -7.4875114,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-484534795",
+      "name": "Maxol",
+      "town": "Lisburn",
+      "lat": 54.5193551,
+      "lng": -6.0319137,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-384545181",
+      "name": "Queensway",
+      "town": "Lisburn",
+      "lat": 54.5313583,
+      "lng": -6.0292102,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2807547821",
+      "name": "Magheramason Service Station",
+      "town": "Londonderry",
+      "lat": 54.9404786,
+      "lng": -7.3847968,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11449091421",
+      "name": "Emo",
+      "town": "Loughinisland",
+      "lat": 54.3332355,
+      "lng": -5.8353486,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866919220",
+      "name": "BP",
+      "town": "Maghaberry",
+      "lat": 54.5058154,
+      "lng": -6.18627,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-344292410",
+      "name": "Bradleys",
+      "town": "Maghera",
+      "lat": 54.8452294,
+      "lng": -6.6723933,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1224785007",
+      "name": "Glen Road Service Station",
+      "town": "Maghera",
+      "lat": 54.8451704,
+      "lng": -6.6787573,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-666963734",
+      "name": "Fuel Station",
+      "town": "Magherafelt",
+      "lat": 54.7488573,
+      "lng": -6.5998487,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042300463",
+      "name": "Maxol",
+      "town": "Manorhamilton",
+      "lat": 54.3044562,
+      "lng": -8.1696143,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-252665372",
+      "name": "Top",
+      "town": "Manorhamilton",
+      "lat": 54.3030209,
+      "lng": -8.1823427,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11002553101",
+      "name": "Fuel Station",
+      "town": "Mayobridge",
+      "lat": 54.1786457,
+      "lng": -6.2398293,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13406846609",
+      "name": "Fuel Station",
+      "town": "Meigh",
+      "lat": 54.1200929,
+      "lng": -6.3868462,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6265921040",
+      "name": "Applegreen",
+      "town": "Monaghan",
+      "lat": 54.2460456,
+      "lng": -6.9771284,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-397257282",
+      "name": "McNally's",
+      "town": "Monaghan",
+      "lat": 54.2277661,
+      "lng": -6.9701847,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11296529611",
+      "name": "Texaco",
+      "town": "Monaghan",
+      "lat": 54.241519,
+      "lng": -6.9496006,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11296529609",
+      "name": "Top",
+      "town": "Monaghan",
+      "lat": 54.2419588,
+      "lng": -6.949269,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-813924097",
+      "name": "Fuel Station",
+      "town": "Moss-Side",
+      "lat": 55.1543129,
+      "lng": -6.4102229,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2001944676",
+      "name": "Faulkner's Filling Station",
+      "town": "Moville",
+      "lat": 55.1926805,
+      "lng": -7.0464834,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-792594603",
+      "name": "Star",
+      "town": "Newbuildings",
+      "lat": 54.9620151,
+      "lng": -7.3558463,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-55140341",
+      "name": "Newry Filling Station",
+      "town": "Newry",
+      "lat": 54.187392,
+      "lng": -6.3352942,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1137575544",
+      "name": "Circle K",
+      "town": "Newtownabbey",
+      "lat": 54.6716531,
+      "lng": -5.9833273,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-376072973",
+      "name": "Morgan Fuels",
+      "town": "Newtownabbey",
+      "lat": 54.6750213,
+      "lng": -5.9804647,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-680789367",
+      "name": "Nicholl Auto 365",
+      "town": "Newtownabbey",
+      "lat": 54.6593118,
+      "lng": -5.9077934,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-286631683",
+      "name": "Tesco",
+      "town": "Newtownabbey",
+      "lat": 54.6570433,
+      "lng": -5.9227253,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-935183996",
+      "name": "Asda",
+      "town": "Newtownards",
+      "lat": 54.5918714,
+      "lng": -5.7096618,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-617775824",
+      "name": "BP",
+      "town": "Newtownards",
+      "lat": 54.5978689,
+      "lng": -5.7059031,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12769315242",
+      "name": "Maxol",
+      "town": "Newtownards",
+      "lat": 54.6016067,
+      "lng": -5.6766376,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1262072002",
+      "name": "Spar Rosevale",
+      "town": "Newtownards",
+      "lat": 54.5957664,
+      "lng": -5.6867482,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1156795893",
+      "name": "Strangford Filling Station",
+      "town": "Newtownards",
+      "lat": 54.5814687,
+      "lng": -5.6751959,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-465719795",
+      "name": "Tesco",
+      "town": "Newtownards",
+      "lat": 54.5865977,
+      "lng": -5.6916452,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2334947716",
+      "name": "Abbey Garage",
+      "town": "Northern Ireland",
+      "lat": 54.5043029,
+      "lng": -8.1918423,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3303363830",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.985009,
+      "lng": -7.2565381,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4159866399",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.526209,
+      "lng": -6.0021159,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4647349936",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.5253975,
+      "lng": -6.0044538,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8793172314",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 55.0573123,
+      "lng": -7.4044387,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866908107",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.9313516,
+      "lng": -6.4168193,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866908108",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.9316726,
+      "lng": -6.4163462,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866908109",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.923209,
+      "lng": -6.4118979,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866908110",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.9232593,
+      "lng": -6.4126044,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11477074831",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.1574579,
+      "lng": -7.1368154,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12041999127",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.8364891,
+      "lng": -7.488531,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043274774",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.0010449,
+      "lng": -7.3533497,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-387158096",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.9376446,
+      "lng": -6.3282568,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-628051402",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 55.0758166,
+      "lng": -7.6794203,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-686285360",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.6939743,
+      "lng": -6.0168337,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-686285386",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 54.6942643,
+      "lng": -6.0190439,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-832598689",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.9167447,
+      "lng": -6.9672966,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-856299361",
+      "name": "Applegreen",
+      "town": "Northern Ireland",
+      "lat": 53.9000344,
+      "lng": -6.8029814,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1932372898",
+      "name": "Asda",
+      "town": "Northern Ireland",
+      "lat": 54.7536088,
+      "lng": -6.0003859,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1985440759",
+      "name": "Asda",
+      "town": "Northern Ireland",
+      "lat": 54.428033,
+      "lng": -6.4363093,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-237590158",
+      "name": "Asda",
+      "town": "Northern Ireland",
+      "lat": 54.3413228,
+      "lng": -7.6311649,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-549404137",
+      "name": "Asda",
+      "town": "Northern Ireland",
+      "lat": 55.1269139,
+      "lng": -6.6522679,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1000280524",
+      "name": "Asda",
+      "town": "Northern Ireland",
+      "lat": 54.829904,
+      "lng": -7.4685332,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3506719493",
+      "name": "Avenue Road Garage",
+      "town": "Northern Ireland",
+      "lat": 54.4586906,
+      "lng": -6.317661,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4593224366",
+      "name": "Avgas",
+      "town": "Northern Ireland",
+      "lat": 54.5850777,
+      "lng": -5.6855352,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4593224367",
+      "name": "Avtur",
+      "town": "Northern Ireland",
+      "lat": 54.5849875,
+      "lng": -5.6853743,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1073558823",
+      "name": "Balleyness service station",
+      "town": "Northern Ireland",
+      "lat": 55.1959418,
+      "lng": -6.5345986,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1118964085",
+      "name": "Ballinagh Service Station",
+      "town": "Northern Ireland",
+      "lat": 53.9334665,
+      "lng": -7.4080778,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8039882244",
+      "name": "Beirnes Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.0407684,
+      "lng": -7.8301027,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1584704536",
+      "name": "Boyd's Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.7550418,
+      "lng": -6.461726,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-434927618",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.6476163,
+      "lng": -5.6489371,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-685070589",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.1802977,
+      "lng": -6.410931,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1112469930",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.4938253,
+      "lng": -6.7541749,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1666898985",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5821298,
+      "lng": -5.8656305,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4422443590",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.3402605,
+      "lng": -7.6262261,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12168602513",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.218983,
+      "lng": -5.8917896,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12866802570",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5039515,
+      "lng": -6.0477702,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12888577498",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.8352992,
+      "lng": -5.8660414,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12947560437",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.4949256,
+      "lng": -6.209637,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13231350308",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.6695482,
+      "lng": -5.9568206,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13298112863",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.60341,
+      "lng": -5.9428831,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-288291255",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.642429,
+      "lng": -5.6925448,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-395654649",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.6554715,
+      "lng": -5.6836876,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-431656844",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.532031,
+      "lng": -6.0419532,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-458047923",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.3380427,
+      "lng": -6.6396376,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-473064735",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5854686,
+      "lng": -5.910952,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-547777564",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.7114166,
+      "lng": -5.8230308,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-549586403",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 55.1392185,
+      "lng": -6.6660259,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-611902129",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5772532,
+      "lng": -5.9420081,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-614926779",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5641133,
+      "lng": -5.9793961,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-641901549",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.645391,
+      "lng": -5.8162922,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-669814697",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.7338067,
+      "lng": -5.828513,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-670040004",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.699838,
+      "lng": -6.105821,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-671740102",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5572881,
+      "lng": -6.0256495,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-738670335",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.7504691,
+      "lng": -5.9950738,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-780353005",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.7480946,
+      "lng": -6.3216116,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-810335210",
+      "name": "BP",
+      "town": "Northern Ireland",
+      "lat": 54.5288695,
+      "lng": -6.073332,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-193493264",
+      "name": "Brackenvale Petrol Station",
+      "town": "Northern Ireland",
+      "lat": 54.5316367,
+      "lng": -5.8952441,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-262245627",
+      "name": "Bradley's Shop and Petrol Station",
+      "town": "Northern Ireland",
+      "lat": 55.0778242,
+      "lng": -7.4537077,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1111146587",
+      "name": "Brady's of Arva",
+      "town": "Northern Ireland",
+      "lat": 53.9218985,
+      "lng": -7.5816557,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8838561407",
+      "name": "Cabragh Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.4893657,
+      "lng": -6.9170308,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1698364002",
+      "name": "Carlisle Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.4115818,
+      "lng": -5.8951412,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2530533285",
+      "name": "Cassidy Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.1326609,
+      "lng": -7.5713183,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1079035734",
+      "name": "Castle Archdale",
+      "town": "Northern Ireland",
+      "lat": 54.47438,
+      "lng": -7.7010452,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-832598692",
+      "name": "Certa",
+      "town": "Northern Ireland",
+      "lat": 53.9171593,
+      "lng": -6.9674991,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-540421267",
+      "name": "Cherryvalley Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.5882194,
+      "lng": -5.8470706,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-346909363",
+      "name": "Circkle K",
+      "town": "Northern Ireland",
+      "lat": 54.2202941,
+      "lng": -5.8871715,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-60480001",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9692427,
+      "lng": -6.3891078,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-270197680",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.2709117,
+      "lng": -6.8739776,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-967224056",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.2636973,
+      "lng": -6.959686,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1590702197",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.3535941,
+      "lng": -6.2681683,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1654429104",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9846013,
+      "lng": -7.3294238,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1695219012",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.1824068,
+      "lng": -6.6965188,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2050789800",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9484997,
+      "lng": -8.0916534,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2062489225",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9438377,
+      "lng": -8.0709195,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2112294049",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.802794,
+      "lng": -7.5921437,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2267263652",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.0694732,
+      "lng": -7.2684858,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2349625918",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9648757,
+      "lng": -7.2294966,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3219708814",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.6153013,
+      "lng": -8.089889,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4767924421",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.7908031,
+      "lng": -7.4740611,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4948621015",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9978323,
+      "lng": -6.8914987,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5632438623",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.6563781,
+      "lng": -8.1183026,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-7649693263",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.0407816,
+      "lng": -7.3782323,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9076365723",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9690115,
+      "lng": -6.7007903,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11835773536",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.9956396,
+      "lng": -6.1801234,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12041999076",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.8289795,
+      "lng": -7.484941,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042127207",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.7949683,
+      "lng": -7.7949995,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042249898",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.4771259,
+      "lng": -8.0968085,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042249911",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.4681169,
+      "lng": -8.328911,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13087183074",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.3458598,
+      "lng": -6.6642803,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-201459247",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.1372469,
+      "lng": -8.0988841,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-382249934",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.5482986,
+      "lng": -6.076371,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-479690419",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.6414702,
+      "lng": -6.1556047,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-552188109",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.6705332,
+      "lng": -5.9254212,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-560508174",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.1883796,
+      "lng": -7.0454725,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-652851412",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.5176934,
+      "lng": -6.0778177,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-678267980",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.355538,
+      "lng": -6.6575302,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-711107075",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.1761762,
+      "lng": -7.7861108,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-720330297",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.0344078,
+      "lng": -6.3740596,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-814255490",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.8461286,
+      "lng": -5.8069096,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-861217185",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.0993699,
+      "lng": -6.206508,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-953287532",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 55.0774401,
+      "lng": -8.2909534,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1121451791",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.9055147,
+      "lng": -6.8030655,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1135990989",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 53.971953,
+      "lng": -8.3008079,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1136799765",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.4883657,
+      "lng": -7.1346807,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1158932297",
+      "name": "Circle K",
+      "town": "Northern Ireland",
+      "lat": 54.4721719,
+      "lng": -6.3238212,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11298828802",
+      "name": "Circle K Express Dunmoran",
+      "town": "Northern Ireland",
+      "lat": 54.3925183,
+      "lng": -6.9735513,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-741575618",
+      "name": "Circle K Express Emyvale Moybridge",
+      "town": "Northern Ireland",
+      "lat": 54.4001099,
+      "lng": -6.9773698,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9484863726",
+      "name": "Classic Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.5967245,
+      "lng": -7.3094452,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10860553332",
+      "name": "Clonmany",
+      "town": "Northern Ireland",
+      "lat": 55.2636253,
+      "lng": -7.4146608,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2524196733",
+      "name": "Conlons",
+      "town": "Northern Ireland",
+      "lat": 54.0172065,
+      "lng": -6.4339973,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1155930100",
+      "name": "Corrib oil",
+      "town": "Northern Ireland",
+      "lat": 53.9387557,
+      "lng": -8.1102617,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11748125169",
+      "name": "Costcutter",
+      "town": "Northern Ireland",
+      "lat": 54.27562,
+      "lng": -6.8657166,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1574250191",
+      "name": "Craigs Road Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.8965279,
+      "lng": -6.3729966,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1587751983",
+      "name": "Cranston Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.4435484,
+      "lng": -6.686624,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-670438142",
+      "name": "CrossRoads Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6523414,
+      "lng": -6.5623303,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-369390072",
+      "name": "Cullens",
+      "town": "Northern Ireland",
+      "lat": 55.149328,
+      "lng": -7.445019,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5413420817",
+      "name": "Culmore Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.5914071,
+      "lng": -7.3165751,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1479304648",
+      "name": "Day-Today",
+      "town": "Northern Ireland",
+      "lat": 54.8741674,
+      "lng": -6.6507916,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11722312369",
+      "name": "Derrychrier Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.9124919,
+      "lng": -6.9618325,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13417431882",
+      "name": "DMG Energy",
+      "town": "Northern Ireland",
+      "lat": 54.2556012,
+      "lng": -6.7001236,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-7747551434",
+      "name": "Doherty's",
+      "town": "Northern Ireland",
+      "lat": 55.3673987,
+      "lng": -7.3317123,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2073943378",
+      "name": "Dolphins",
+      "town": "Northern Ireland",
+      "lat": 54.0530634,
+      "lng": -7.7997695,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-309930155",
+      "name": "Donaghy's",
+      "town": "Northern Ireland",
+      "lat": 55.0708736,
+      "lng": -7.2685996,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6692690891",
+      "name": "Donegal Oil",
+      "town": "Northern Ireland",
+      "lat": 55.02676,
+      "lng": -7.7726047,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-295319135",
+      "name": "Donegal Oil",
+      "town": "Northern Ireland",
+      "lat": 55.0940151,
+      "lng": -8.2840792,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6388067693",
+      "name": "Donnelly's Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.1215277,
+      "lng": -6.353685,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1167784576",
+      "name": "Drumharvey Service Centre",
+      "town": "Northern Ireland",
+      "lat": 54.4751572,
+      "lng": -7.6235047,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4450868119",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.6423194,
+      "lng": -7.3448817,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6818460757",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.8561435,
+      "lng": -8.3058438,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10822783911",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.3065527,
+      "lng": -6.2010205,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12462774877",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.2942208,
+      "lng": -6.3753185,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13105753583",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.4405294,
+      "lng": -6.5109814,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-320831215",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.629608,
+      "lng": -5.9223037,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-388941789",
+      "name": "Emo",
+      "town": "Northern Ireland",
+      "lat": 54.5283819,
+      "lng": -6.0675718,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-556507588",
+      "name": "Emo Express Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.6647564,
+      "lng": -6.2143306,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-770723926",
+      "name": "Emo Fuel",
+      "town": "Northern Ireland",
+      "lat": 54.4666908,
+      "lng": -7.6259234,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-516493255",
+      "name": "Emo Oil - Speedline Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.5760146,
+      "lng": -5.9779851,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2730688822",
+      "name": "Esso",
+      "town": "Northern Ireland",
+      "lat": 54.0458436,
+      "lng": -6.5990363,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12814922056",
+      "name": "Esso",
+      "town": "Northern Ireland",
+      "lat": 54.2694648,
+      "lng": -6.2414397,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-684968452",
+      "name": "Esso",
+      "town": "Northern Ireland",
+      "lat": 54.096625,
+      "lng": -6.3611511,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-965986551",
+      "name": "Eurospar Fuel",
+      "town": "Northern Ireland",
+      "lat": 54.0607996,
+      "lng": -6.0100768,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5616008688",
+      "name": "Finlay Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.4605549,
+      "lng": -7.0280501,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-263268328",
+      "name": "Fiveways Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.1914236,
+      "lng": -6.3511988,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12158256083",
+      "name": "Fivoy Filling Station",
+      "town": "Northern Ireland",
+      "lat": 55.0021795,
+      "lng": -6.5027326,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1360363602",
+      "name": "Frazers",
+      "town": "Northern Ireland",
+      "lat": 54.2963582,
+      "lng": -7.4667883,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1056844546",
+      "name": "Fred Martins",
+      "town": "Northern Ireland",
+      "lat": 54.48707,
+      "lng": -6.8765735,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-126985837",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6327811,
+      "lng": -5.846465,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-441261040",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0151776,
+      "lng": -6.3204463,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-531573591",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.050877,
+      "lng": -6.9254121,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-794408627",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4543968,
+      "lng": -5.9922478,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-947007661",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.0173677,
+      "lng": -7.3246379,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1087556681",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3395171,
+      "lng": -6.2021511,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1292338522",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4423136,
+      "lng": -6.1148059,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1303822663",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1152771,
+      "lng": -7.582839,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1319512644",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2444844,
+      "lng": -7.4359084,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1579314110",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.0327944,
+      "lng": -7.1172379,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1587385964",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9092149,
+      "lng": -6.6639647,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1587385971",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9066984,
+      "lng": -6.6685647,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1929827941",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0128558,
+      "lng": -7.5266849,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1933777073",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3518352,
+      "lng": -6.6709713,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2481140555",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4144891,
+      "lng": -7.164403,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2808546353",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8012221,
+      "lng": -7.6418797,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2808686218",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.1668138,
+      "lng": -7.7340193,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3000310225",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3528301,
+      "lng": -6.6408817,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3010280857",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5138015,
+      "lng": -5.8950647,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3044827471",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 53.9214918,
+      "lng": -6.4009549,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3049021316",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0141128,
+      "lng": -6.4168956,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3229758028",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.73198,
+      "lng": -6.1934419,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3816024221",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.608445,
+      "lng": -5.6045189,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3894875477",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 53.9207403,
+      "lng": -7.8686786,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4099140441",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1182742,
+      "lng": -7.346714,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4254411390",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5593317,
+      "lng": -6.0595764,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6289573818",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.2497414,
+      "lng": -7.6237045,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6388067695",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1178155,
+      "lng": -6.3564316,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6597536043",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.1154869,
+      "lng": -7.4608446,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6837668306",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1190712,
+      "lng": -7.0110798,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6985823044",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.222148,
+      "lng": -6.4842436,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-7103789362",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4958866,
+      "lng": -7.32018,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-7936849018",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4282205,
+      "lng": -5.4813683,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8246257829",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0671816,
+      "lng": -7.0629563,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8793269403",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.0779259,
+      "lng": -7.4535884,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8959124279",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2524516,
+      "lng": -5.6416251,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9421348888",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2001268,
+      "lng": -7.5755858,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9969493902",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2634309,
+      "lng": -5.6103785,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9979888999",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4452872,
+      "lng": -8.2877402,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10822778398",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4579629,
+      "lng": -5.4406102,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10822834134",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6599586,
+      "lng": -5.6900248,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866929895",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5950608,
+      "lng": -5.8012897,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866935350",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2982544,
+      "lng": -6.5237346,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866939275",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.2743107,
+      "lng": -7.3994391,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10875471053",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3440151,
+      "lng": -6.2730962,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10877984146",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2555486,
+      "lng": -5.9497902,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11390910663",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1313603,
+      "lng": -6.904656,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11393978872",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1224851,
+      "lng": -7.2486027,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11483120877",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2312915,
+      "lng": -6.0305033,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11971747532",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3241757,
+      "lng": -5.7082856,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043238403",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1016341,
+      "lng": -7.4508544,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12119159598",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0159634,
+      "lng": -6.3096473,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12367275033",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0499278,
+      "lng": -6.3437857,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12452871330",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8057634,
+      "lng": -6.3927622,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12452900531",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3855972,
+      "lng": -7.6391552,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12453133179",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3160241,
+      "lng": -5.7097806,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12456152855",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5038001,
+      "lng": -6.0577784,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12460939532",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.0502149,
+      "lng": -6.927187,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461019988",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.997972,
+      "lng": -6.331687,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461037085",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9856585,
+      "lng": -5.991719,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461038713",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4164219,
+      "lng": -7.8143236,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461065075",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4561557,
+      "lng": -6.3218848,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461266513",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6438916,
+      "lng": -5.5435158,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461324061",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.851357,
+      "lng": -5.8048153,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461352978",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4112684,
+      "lng": -7.1714021,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461363460",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4454666,
+      "lng": -6.795048,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461402826",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5341344,
+      "lng": -6.8171266,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12462750734",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5516029,
+      "lng": -5.7506139,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12462776793",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.394605,
+      "lng": -5.7593002,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12463663785",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2579987,
+      "lng": -5.8427618,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12463696772",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.647507,
+      "lng": -6.7521621,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12463779166",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5236384,
+      "lng": -7.1978326,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12464974320",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5405881,
+      "lng": -6.6983094,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12465037906",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8563704,
+      "lng": -5.815353,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12759816227",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.048814,
+      "lng": -6.6074467,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12762640130",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0826571,
+      "lng": -6.597385,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12852662529",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1091981,
+      "lng": -6.0439822,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12918866189",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1208459,
+      "lng": -5.8983229,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12965714880",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.180238,
+      "lng": -6.4110955,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13104292764",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4607676,
+      "lng": -6.5863942,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13150147558",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5919021,
+      "lng": -7.0439622,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13169174066",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6468449,
+      "lng": -7.1699035,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13206410947",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6163554,
+      "lng": -7.4907167,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13206634154",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5896812,
+      "lng": -7.4935434,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13206675308",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5940391,
+      "lng": -6.9263282,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13464115704",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5850177,
+      "lng": -5.9756834,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13602469752",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8726559,
+      "lng": -6.4791749,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-151256672",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9895219,
+      "lng": -7.2938737,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-155057816",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8074968,
+      "lng": -6.2209347,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-169147983",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3695658,
+      "lng": -5.854017,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-181912863",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9498494,
+      "lng": -7.6967272,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-235850299",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4367134,
+      "lng": -6.3004587,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-260351134",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.7467837,
+      "lng": -7.6128523,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-268204228",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8519039,
+      "lng": -6.3530914,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-291149616",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4576412,
+      "lng": -6.3224952,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-299864755",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3687496,
+      "lng": -6.2175188,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-367627155",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.572648,
+      "lng": -5.9760114,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-442299789",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.0080206,
+      "lng": -7.3197969,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-456948235",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3541187,
+      "lng": -6.6546627,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-465417746",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2555767,
+      "lng": -7.4477545,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-469907743",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6478916,
+      "lng": -6.6191316,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-482312541",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0620363,
+      "lng": -6.6433961,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-545004348",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4605711,
+      "lng": -6.3490528,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-545004355",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.457615,
+      "lng": -6.3570323,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-547497225",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.7184806,
+      "lng": -5.8209907,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-556501875",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.58828,
+      "lng": -6.2129804,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-584670273",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1064635,
+      "lng": -6.2702307,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-607901326",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4211713,
+      "lng": -6.4570168,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-620375759",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5931299,
+      "lng": -5.6890555,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-677167908",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4757728,
+      "lng": -8.0926856,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-679274950",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0488773,
+      "lng": -6.6072986,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-679547338",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0558173,
+      "lng": -6.6210176,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-680687093",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0827415,
+      "lng": -6.5974689,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-680687217",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.080015,
+      "lng": -6.6056158,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-681491850",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.0968082,
+      "lng": -6.5457158,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-683410087",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1398316,
+      "lng": -6.3617449,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-692224224",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2039442,
+      "lng": -7.4927641,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-725862948",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.7066894,
+      "lng": -7.5913429,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-754945489",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.015805,
+      "lng": -6.3996263,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-757729757",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.582857,
+      "lng": -5.9615052,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-764221818",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.1987707,
+      "lng": -7.6912095,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-802726653",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.906229,
+      "lng": -6.6676415,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-806050177",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.7835656,
+      "lng": -6.8066403,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-822914377",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4234465,
+      "lng": -7.5935561,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-835331619",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4555845,
+      "lng": -6.3301919,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-850413232",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9787347,
+      "lng": -7.4116356,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-850413233",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9782168,
+      "lng": -7.4093616,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-859731718",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.995708,
+      "lng": -7.7303905,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-957467283",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3542791,
+      "lng": -7.5965005,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-968226076",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.1124561,
+      "lng": -7.6894147,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1051196539",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9931809,
+      "lng": -7.2802023,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1060256856",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.161583,
+      "lng": -7.4292147,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1064529166",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.7605954,
+      "lng": -6.5061139,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1067942096",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.0197575,
+      "lng": -7.6520687,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1068053173",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6523937,
+      "lng": -8.2560861,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1074334446",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9359621,
+      "lng": -7.7940565,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1096356052",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.1650662,
+      "lng": -7.2591528,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1167760851",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 55.2795666,
+      "lng": -7.3937967,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1191932261",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3784673,
+      "lng": -7.313435,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241306407",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.644654,
+      "lng": -5.5472576,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241308828",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5035672,
+      "lng": -6.7803052,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241309166",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9118002,
+      "lng": -6.9626535,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241309954",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3796653,
+      "lng": -6.3056291,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241310790",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.691886,
+      "lng": -5.9449051,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241311515",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.3836325,
+      "lng": -5.5415577,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241311882",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.9424697,
+      "lng": -6.2515037,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241313164",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6185603,
+      "lng": -6.5554851,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241313532",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.7427255,
+      "lng": -6.0073415,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241629500",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4893812,
+      "lng": -6.6349752,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1290210333",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8135505,
+      "lng": -6.705873,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1300878704",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8719311,
+      "lng": -6.4993613,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1300887992",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.8720465,
+      "lng": -6.499441,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1354624195",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5436223,
+      "lng": -7.8556184,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1385522049",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.6734311,
+      "lng": -6.9416181,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1391770744",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.5943698,
+      "lng": -6.7785775,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1425653617",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.248089,
+      "lng": -6.7039421,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1459925602",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.2399269,
+      "lng": -6.7226515,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-relation-7950069",
+      "name": "Fuel Station",
+      "town": "Northern Ireland",
+      "lat": 54.4932141,
+      "lng": -6.1916844,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-497448864",
+      "name": "Glendale",
+      "town": "Northern Ireland",
+      "lat": 54.6077909,
+      "lng": -7.2483299,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4838089631",
+      "name": "Glenties Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.8007022,
+      "lng": -8.3010838,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2563685207",
+      "name": "Glenview Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.1668624,
+      "lng": -6.3435053,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-317610125",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.3838393,
+      "lng": -6.5494121,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-344286754",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 55.2508483,
+      "lng": -7.2657287,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-956594361",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.7094868,
+      "lng": -5.8278495,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1100808908",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.4793328,
+      "lng": -6.2304819,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1377413930",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.5002499,
+      "lng": -8.1916566,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1721561446",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.5390128,
+      "lng": -6.7042772,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1770790128",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.2916853,
+      "lng": -7.8788198,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-7773161717",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 53.9207691,
+      "lng": -6.9929061,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10073129315",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.4493504,
+      "lng": -6.3811011,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866947176",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.6965419,
+      "lng": -6.6644527,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12036766081",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.2456504,
+      "lng": -6.9674197,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12041558165",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 55.032053,
+      "lng": -7.4540924,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13204459845",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.505822,
+      "lng": -6.7807439,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13395667552",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.4063112,
+      "lng": -5.8946697,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-62158974",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.9485416,
+      "lng": -7.734376,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-215408347",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.6101368,
+      "lng": -5.9238823,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-426142532",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.5916335,
+      "lng": -5.9338086,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-659503513",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.5873889,
+      "lng": -5.8854386,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-914865713",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.5995431,
+      "lng": -5.9475021,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-935383474",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.6642415,
+      "lng": -6.7210994,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1080120567",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.6521013,
+      "lng": -6.7489604,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1094122466",
+      "name": "Go",
+      "town": "Northern Ireland",
+      "lat": 54.4144088,
+      "lng": -7.1648656,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1975351750",
+      "name": "GO",
+      "town": "Northern Ireland",
+      "lat": 54.4155404,
+      "lng": -6.4508017,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-252482615",
+      "name": "GO",
+      "town": "Northern Ireland",
+      "lat": 54.6523019,
+      "lng": -6.744784,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12462847319",
+      "name": "GO - Petrol Station",
+      "town": "Northern Ireland",
+      "lat": 55.0491739,
+      "lng": -6.9536711,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1327875636",
+      "name": "Go 24 Express",
+      "town": "Northern Ireland",
+      "lat": 54.6095047,
+      "lng": -5.9453566,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13390960618",
+      "name": "Go Boulevard",
+      "town": "Northern Ireland",
+      "lat": 54.3312389,
+      "lng": -6.2793839,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043274785",
+      "name": "Go Fuels",
+      "town": "Northern Ireland",
+      "lat": 53.9844615,
+      "lng": -7.3485499,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-340116711",
+      "name": "Go Petrol",
+      "town": "Northern Ireland",
+      "lat": 54.621145,
+      "lng": -5.9374611,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2698711448",
+      "name": "Go Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.6851356,
+      "lng": -6.7493483,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-318631536",
+      "name": "Gort Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.8423077,
+      "lng": -6.667818,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12041558124",
+      "name": "Grove Service Station",
+      "town": "Northern Ireland",
+      "lat": 55.0401363,
+      "lng": -7.3763303,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2990307828",
+      "name": "Happy Days",
+      "town": "Northern Ireland",
+      "lat": 55.0938827,
+      "lng": -8.2838522,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6795870251",
+      "name": "Healy's Garage",
+      "town": "Northern Ireland",
+      "lat": 54.0717,
+      "lng": -8.2049989,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-875579725",
+      "name": "Hillhead Service Station",
+      "town": "Northern Ireland",
+      "lat": 55.1970537,
+      "lng": -6.26167,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1301852089",
+      "name": "Hillside Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.8094425,
+      "lng": -6.5173002,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042222714",
+      "name": "Holmes Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.6524302,
+      "lng": -8.1423962,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11215229948",
+      "name": "Inniskeen Fuels LTD",
+      "town": "Northern Ireland",
+      "lat": 54.0032578,
+      "lng": -6.5807857,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3010286788",
+      "name": "Jamesons",
+      "town": "Northern Ireland",
+      "lat": 54.5240144,
+      "lng": -5.8886783,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10988895418",
+      "name": "K",
+      "town": "Northern Ireland",
+      "lat": 54.1064777,
+      "lng": -5.902629,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1101059825",
+      "name": "K Express",
+      "town": "Northern Ireland",
+      "lat": 54.4681322,
+      "lng": -6.3670861,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11477074808",
+      "name": "Keating Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.1567834,
+      "lng": -7.1390311,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6251684089",
+      "name": "Kelly's Service Station",
+      "town": "Northern Ireland",
+      "lat": 55.2486422,
+      "lng": -7.2638777,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866949246",
+      "name": "Kenny's",
+      "town": "Northern Ireland",
+      "lat": 54.7451978,
+      "lng": -6.3056738,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1155643736",
+      "name": "Kenny's",
+      "town": "Northern Ireland",
+      "lat": 54.7508414,
+      "lng": -6.6138283,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12161648473",
+      "name": "Killen's",
+      "town": "Northern Ireland",
+      "lat": 54.1952619,
+      "lng": -6.1424028,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2219945792",
+      "name": "Kinallen Coach Works",
+      "town": "Northern Ireland",
+      "lat": 54.3808014,
+      "lng": -6.0715036,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1181761604",
+      "name": "Ladas Drive",
+      "town": "Northern Ireland",
+      "lat": 54.5808186,
+      "lng": -5.8948284,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1034535268",
+      "name": "Larkin's Centra",
+      "town": "Northern Ireland",
+      "lat": 54.165404,
+      "lng": -6.333519,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1284398642",
+      "name": "Laverys Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.4300782,
+      "lng": -6.458602,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-254438300",
+      "name": "Leonard's",
+      "town": "Northern Ireland",
+      "lat": 54.3588143,
+      "lng": -7.5771695,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-529137792",
+      "name": "Link Service Station",
+      "town": "Northern Ireland",
+      "lat": 55.0117844,
+      "lng": -7.3467688,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-842843086",
+      "name": "Linn Road Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.8508105,
+      "lng": -5.8399741,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-664449862",
+      "name": "Loughview Spar",
+      "town": "Northern Ireland",
+      "lat": 54.4817502,
+      "lng": -6.3538346,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6818503785",
+      "name": "Marleys",
+      "town": "Northern Ireland",
+      "lat": 54.8419281,
+      "lng": -7.9356627,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-282117471",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.06677,
+      "lng": -6.0145225,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-288338717",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.0151372,
+      "lng": -6.3997706,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-313311903",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.2003163,
+      "lng": -6.2542203,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-355269390",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.5011168,
+      "lng": -6.6588317,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1574234838",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.1502324,
+      "lng": -7.1561216,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1585010068",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.7782472,
+      "lng": -6.5633169,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1981034736",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.4598333,
+      "lng": -5.830512,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2218641112",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.4130659,
+      "lng": -6.1550349,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2404314565",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.3337041,
+      "lng": -5.7167976,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3010285077",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.5205772,
+      "lng": -5.8877583,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3075439235",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.1825643,
+      "lng": -7.9656162,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4230031371",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6765234,
+      "lng": -5.9718561,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5437005346",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.3503764,
+      "lng": -6.2782399,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5973398051",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.2014561,
+      "lng": -6.6453148,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6816153211",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.1908459,
+      "lng": -6.6561162,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8500921069",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.5933308,
+      "lng": -5.9900198,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9266296428",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.7739854,
+      "lng": -5.95122,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10180539072",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.0694898,
+      "lng": -5.9885104,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10822825627",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6632957,
+      "lng": -5.6602992,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866944476",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.2922835,
+      "lng": -5.8376982,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866947175",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.7935618,
+      "lng": -6.782728,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866963381",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 53.981506,
+      "lng": -6.3946512,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11272512986",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.0669827,
+      "lng": -7.2693923,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12041570683",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.0179047,
+      "lng": -7.4791154,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043274773",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.0098099,
+      "lng": -7.3562493,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12842010143",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6083581,
+      "lng": -5.5303962,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12855640923",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.3988601,
+      "lng": -5.6520751,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12880942430",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.7427079,
+      "lng": -6.0077429,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13042886297",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.9939445,
+      "lng": -7.3026575,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13197417899",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6310197,
+      "lng": -6.7425476,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13256849918",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.676935,
+      "lng": -5.9927636,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13353901088",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6219099,
+      "lng": -5.9385378,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-228838310",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.8657646,
+      "lng": -6.2812264,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-246475335",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.5854191,
+      "lng": -5.9578741,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-296933337",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.600131,
+      "lng": -5.91409,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-300651391",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.0006143,
+      "lng": -6.4034319,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-360125907",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 53.9941409,
+      "lng": -6.3838683,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-499156636",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.1159245,
+      "lng": -6.6395799,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-669518146",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6510925,
+      "lng": -5.6750415,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-670017219",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.7038058,
+      "lng": -6.1760002,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-680789364",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6538269,
+      "lng": -5.9131152,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-689160512",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6769339,
+      "lng": -5.9927561,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-779141004",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.671364,
+      "lng": -5.9007658,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-813368618",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.7214024,
+      "lng": -6.2208344,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-997460357",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.1324965,
+      "lng": -6.6785176,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1040928191",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6267345,
+      "lng": -5.9384555,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1223095061",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 55.133635,
+      "lng": -6.6530937,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241309469",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.342118,
+      "lng": -6.5424286,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1353964047",
+      "name": "Maxol",
+      "town": "Northern Ireland",
+      "lat": 54.6632971,
+      "lng": -5.660244,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1241314377",
+      "name": "Maxol 24hr",
+      "town": "Northern Ireland",
+      "lat": 54.6000799,
+      "lng": -5.8801431,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-480096340",
+      "name": "Maxol A55",
+      "town": "Northern Ireland",
+      "lat": 54.5471543,
+      "lng": -5.9375519,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-438377136",
+      "name": "Maxol Twinburn Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.6923522,
+      "lng": -5.9182985,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-656304584",
+      "name": "McCanns",
+      "town": "Northern Ireland",
+      "lat": 54.8725121,
+      "lng": -6.4889448,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1571733608",
+      "name": "McCaugheys Broomfield",
+      "town": "Northern Ireland",
+      "lat": 54.0651684,
+      "lng": -6.7010003,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-359530065",
+      "name": "McClafferty's (Neil Rúa's)",
+      "town": "Northern Ireland",
+      "lat": 55.1204867,
+      "lng": -8.1334907,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5178503435",
+      "name": "McClean's",
+      "town": "Northern Ireland",
+      "lat": 55.2946493,
+      "lng": -7.2606865,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-740749435",
+      "name": "McGee's Service Station",
+      "town": "Northern Ireland",
+      "lat": 55.1363451,
+      "lng": -8.1060822,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-948611793",
+      "name": "McGeever's",
+      "town": "Northern Ireland",
+      "lat": 55.1166585,
+      "lng": -8.140496,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11786805796",
+      "name": "McGeown Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.0698231,
+      "lng": -7.0665239,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11345639841",
+      "name": "McMullen Oils",
+      "town": "Northern Ireland",
+      "lat": 54.074383,
+      "lng": -7.0850107,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12670304144",
+      "name": "McNicholl's",
+      "town": "Northern Ireland",
+      "lat": 54.9284303,
+      "lng": -6.9210599,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1188539687",
+      "name": "McQuaid's",
+      "town": "Northern Ireland",
+      "lat": 54.3295423,
+      "lng": -6.9242773,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11695200399",
+      "name": "Melrose Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.1901112,
+      "lng": -8.0154894,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1590702125",
+      "name": "Midway Cars",
+      "town": "Northern Ireland",
+      "lat": 54.4002084,
+      "lng": -6.2787359,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9709692001",
+      "name": "Millburn SPAR & Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.6520367,
+      "lng": -6.7462122,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1354443343",
+      "name": "Mount Merrion Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.5712968,
+      "lng": -5.9021333,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-640444591",
+      "name": "Mourneview Garage",
+      "town": "Northern Ireland",
+      "lat": 54.3167035,
+      "lng": -6.1558621,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5351397130",
+      "name": "Murphy Bros.",
+      "town": "Northern Ireland",
+      "lat": 54.0614316,
+      "lng": -6.4376173,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13190262302",
+      "name": "Nicholl",
+      "town": "Northern Ireland",
+      "lat": 54.5336437,
+      "lng": -6.6726125,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-636576162",
+      "name": "Nicholl",
+      "town": "Northern Ireland",
+      "lat": 55.0113535,
+      "lng": -7.3171937,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1202375163",
+      "name": "Nicholl",
+      "town": "Northern Ireland",
+      "lat": 55.0332514,
+      "lng": -7.1140728,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-231217811",
+      "name": "Nicholl Auto 365",
+      "town": "Northern Ireland",
+      "lat": 54.7296695,
+      "lng": -6.2269258,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13534443424",
+      "name": "Nicholl Auto Limavady",
+      "town": "Northern Ireland",
+      "lat": 55.0369024,
+      "lng": -6.9399162,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1145600756",
+      "name": "Nicholl Oils",
+      "town": "Northern Ireland",
+      "lat": 54.3591684,
+      "lng": -7.6322098,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11175220736",
+      "name": "Nicholl Self-Service",
+      "town": "Northern Ireland",
+      "lat": 55.0772762,
+      "lng": -6.5139274,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-548910064",
+      "name": "Nicholls",
+      "town": "Northern Ireland",
+      "lat": 55.1287259,
+      "lng": -6.6679601,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1302569183",
+      "name": "Nichols",
+      "town": "Northern Ireland",
+      "lat": 54.7573198,
+      "lng": -6.4572797,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5649076785",
+      "name": "O'Kane Fuels Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.905983,
+      "lng": -6.3891795,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5200436740",
+      "name": "O'Kane's Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.9272559,
+      "lng": -6.9406155,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-248920088",
+      "name": "Oriel Service Station",
+      "town": "Northern Ireland",
+      "lat": 53.9882911,
+      "lng": -6.3982745,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2160119617",
+      "name": "Palmbush Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.5338969,
+      "lng": -7.7287438,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1156811047",
+      "name": "Parkview Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.5870113,
+      "lng": -5.6845887,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3078058019",
+      "name": "Patterson Oil",
+      "town": "Northern Ireland",
+      "lat": 54.401054,
+      "lng": -6.3956642,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11330175081",
+      "name": "PJ's Service Station",
+      "town": "Northern Ireland",
+      "lat": 53.9687795,
+      "lng": -6.5714241,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-791528969",
+      "name": "Pointside Garage",
+      "town": "Northern Ireland",
+      "lat": 54.1626105,
+      "lng": -6.3297131,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1100809120",
+      "name": "Poole's",
+      "town": "Northern Ireland",
+      "lat": 54.4790389,
+      "lng": -6.2302491,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1397523724",
+      "name": "Quarter Road Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.1212237,
+      "lng": -5.898935,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1035956597",
+      "name": "Roarty's",
+      "town": "Northern Ireland",
+      "lat": 55.0303727,
+      "lng": -8.1418495,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10923938360",
+      "name": "Rockmount",
+      "town": "Northern Ireland",
+      "lat": 54.1853231,
+      "lng": -6.322929,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5882500226",
+      "name": "Sainsbury's",
+      "town": "Northern Ireland",
+      "lat": 54.5130146,
+      "lng": -6.7635237,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-134743765",
+      "name": "Sainsbury's",
+      "town": "Northern Ireland",
+      "lat": 54.4927383,
+      "lng": -6.0641824,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-354625367",
+      "name": "Sainsbury's",
+      "town": "Northern Ireland",
+      "lat": 55.1196678,
+      "lng": -6.6706399,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-371336872",
+      "name": "Sainsbury's",
+      "town": "Northern Ireland",
+      "lat": 54.6270602,
+      "lng": -5.8573553,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-516491694",
+      "name": "Sainsbury's",
+      "town": "Northern Ireland",
+      "lat": 54.5825368,
+      "lng": -5.978763,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1227812398",
+      "name": "Sainsbury's",
+      "town": "Northern Ireland",
+      "lat": 54.6453536,
+      "lng": -5.6704318,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-39381068",
+      "name": "Sainsbury's Petrol Station",
+      "town": "Northern Ireland",
+      "lat": 54.5649468,
+      "lng": -5.9069697,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-878455322",
+      "name": "Sams Bridge Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.2587417,
+      "lng": -6.9588585,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4593190419",
+      "name": "Scrabo Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.5919357,
+      "lng": -5.7059508,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-relation-17807203",
+      "name": "Shell",
+      "town": "Northern Ireland",
+      "lat": 54.957223,
+      "lng": -7.7444432,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-954927673",
+      "name": "Siopa Bialann Chroichsli",
+      "town": "Northern Ireland",
+      "lat": 55.0266524,
+      "lng": -8.2610498,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-670690764",
+      "name": "Slate Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.6097872,
+      "lng": -6.8666288,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2530537258",
+      "name": "Smith's Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.1252585,
+      "lng": -7.5739114,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1701505991",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.073224,
+      "lng": -6.4837064,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3980433936",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.1303514,
+      "lng": -6.5564081,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4450868120",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.5072722,
+      "lng": -7.1719533,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4886325359",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.5506217,
+      "lng": -7.3882098,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5310480097",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.7332611,
+      "lng": -7.4224985,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5795949214",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.1311289,
+      "lng": -6.6764458,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11751193399",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.0637826,
+      "lng": -6.5198406,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12209929559",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.997705,
+      "lng": -6.3529546,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12462776931",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.506865,
+      "lng": -5.7142089,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12649790224",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.1887349,
+      "lng": -6.368919,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12865308699",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.2433985,
+      "lng": -7.6238208,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13172887736",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.4127074,
+      "lng": -6.7457144,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-494410413",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.4743831,
+      "lng": -5.9063516,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-532954301",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.1386313,
+      "lng": -6.659519,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-553357510",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.676239,
+      "lng": -5.9151111,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-607901322",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.4215201,
+      "lng": -6.4599925,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-618579153",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.5981412,
+      "lng": -5.9583631,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-664930785",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.7171123,
+      "lng": -6.0030506,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-708536218",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.1318638,
+      "lng": -6.3255963,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-735017754",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.6119295,
+      "lng": -7.3012805,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-813171095",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.6475736,
+      "lng": -6.8628566,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-915150271",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.5726804,
+      "lng": -5.9949621,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1038282650",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.5539596,
+      "lng": -6.0276618,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1124387149",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.049684,
+      "lng": -6.4354905,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1133598777",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.4116039,
+      "lng": -6.9714666,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1187591050",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.2080754,
+      "lng": -6.5235599,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1206491592",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 54.3149822,
+      "lng": -6.3033688,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1227346323",
+      "name": "Solo",
+      "town": "Northern Ireland",
+      "lat": 55.1075588,
+      "lng": -6.4210924,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2305151885",
+      "name": "Solo Clifton Street Station",
+      "town": "Northern Ireland",
+      "lat": 54.6058601,
+      "lng": -5.933856,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12951574616",
+      "name": "star",
+      "town": "Northern Ireland",
+      "lat": 54.7656344,
+      "lng": -6.441357,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2335173351",
+      "name": "Star",
+      "town": "Northern Ireland",
+      "lat": 54.63263,
+      "lng": -5.8892945,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-5731012321",
+      "name": "Star",
+      "town": "Northern Ireland",
+      "lat": 54.9766496,
+      "lng": -7.2667864,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-456946106",
+      "name": "Star",
+      "town": "Northern Ireland",
+      "lat": 54.3508609,
+      "lng": -6.6584715,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-813351956",
+      "name": "Star",
+      "town": "Northern Ireland",
+      "lat": 54.6521099,
+      "lng": -7.0339341,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1415686469",
+      "name": "Star",
+      "town": "Northern Ireland",
+      "lat": 54.7593141,
+      "lng": -6.5995582,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12461035276",
+      "name": "Star Petrol Station",
+      "town": "Northern Ireland",
+      "lat": 55.0541361,
+      "lng": -6.9473555,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1299194332",
+      "name": "Stewarts oil",
+      "town": "Northern Ireland",
+      "lat": 53.9418409,
+      "lng": -8.1057404,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-228658034",
+      "name": "Tannaghmore Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.7855509,
+      "lng": -6.2524495,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866938709",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.619598,
+      "lng": -5.8595755,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13233566555",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.6770844,
+      "lng": -5.9677712,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-148546056",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.5510848,
+      "lng": -5.9214692,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-151273132",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.7151417,
+      "lng": -5.8140093,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-231218650",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.7156409,
+      "lng": -6.2153736,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-244814445",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.6103236,
+      "lng": -5.9257756,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-262141392",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.5015279,
+      "lng": -6.77482,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-312747556",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.5140437,
+      "lng": -6.0565984,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-733392266",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.6770824,
+      "lng": -5.9677616,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-738373578",
+      "name": "Tesco",
+      "town": "Northern Ireland",
+      "lat": 54.6462042,
+      "lng": -5.6587043,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-304436930",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.3429636,
+      "lng": -6.6589553,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-317609981",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.3814673,
+      "lng": -6.5505404,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-459500587",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4228518,
+      "lng": -6.4274609,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-529594612",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 55.0655873,
+      "lng": -7.2701166,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1112469929",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4868527,
+      "lng": -6.7448708,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1262071998",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.5958405,
+      "lng": -5.6842822,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1367276670",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.2961532,
+      "lng": -7.6415089,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1574244698",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.9154063,
+      "lng": -6.4049315,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1587751988",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4452788,
+      "lng": -6.6888421,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1593274351",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 55.1717957,
+      "lng": -6.7108648,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2288043577",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.3788374,
+      "lng": -7.459097,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2402019525",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.32446,
+      "lng": -5.7129784,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2404314554",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.3305229,
+      "lng": -5.7151427,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2811152056",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 55.0394962,
+      "lng": -7.3769307,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3059948941",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4351238,
+      "lng": -6.4173717,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6388067694",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.1153548,
+      "lng": -6.357719,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8831507678",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4607022,
+      "lng": -6.346364,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-8836286613",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.8468497,
+      "lng": -6.7208407,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9005053741",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4859267,
+      "lng": -5.5302369,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9084805378",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 53.9412006,
+      "lng": -8.1005349,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10571644243",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.3623065,
+      "lng": -6.4216792,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043274776",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 53.9750552,
+      "lng": -7.3543082,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12880721199",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.5214644,
+      "lng": -6.0597153,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13151016634",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.508865,
+      "lng": -6.0331584,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-13179337909",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.6425932,
+      "lng": -5.9356431,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-427044299",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.7007773,
+      "lng": -5.8864365,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-454330737",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.8696917,
+      "lng": -6.2911336,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-555817641",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.1063877,
+      "lng": -6.2702014,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-556441274",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.54282,
+      "lng": -6.2019353,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-667510322",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.5746971,
+      "lng": -6.6772497,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-712131568",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 55.0561423,
+      "lng": -7.8287597,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-723868074",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.3992873,
+      "lng": -6.4858364,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-733055458",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.6630337,
+      "lng": -5.910673,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-738684045",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.588477,
+      "lng": -5.8251685,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-810331152",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.7777649,
+      "lng": -6.563206,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-814083773",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.7368397,
+      "lng": -6.0415525,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-824874304",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.5462265,
+      "lng": -5.741798,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1082189939",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.4624581,
+      "lng": -6.2915595,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1125462110",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.479747,
+      "lng": -6.7817337,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1136802766",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.5832051,
+      "lng": -5.8404894,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1413839633",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.455068,
+      "lng": -6.3200912,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1419692701",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.5516196,
+      "lng": -5.7414239,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1429241010",
+      "name": "Texaco",
+      "town": "Northern Ireland",
+      "lat": 54.754036,
+      "lng": -5.7185845,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-453082812",
+      "name": "The Phoenix",
+      "town": "Northern Ireland",
+      "lat": 54.8542049,
+      "lng": -6.2755912,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1248994486",
+      "name": "Tomas MacConmide",
+      "town": "Northern Ireland",
+      "lat": 53.9716315,
+      "lng": -6.4871974,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10866899042",
+      "name": "Tommy Martin Fuels",
+      "town": "Northern Ireland",
+      "lat": 54.2276049,
+      "lng": -6.9583576,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-9078976401",
+      "name": "top",
+      "town": "Northern Ireland",
+      "lat": 54.1297486,
+      "lng": -6.8984144,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1226105737",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.4822824,
+      "lng": -8.2688381,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1883097231",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.1821375,
+      "lng": -7.3549455,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2667642315",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.347321,
+      "lng": -7.6525465,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2796627905",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.639739,
+      "lng": -8.3871063,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3878557280",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.2859605,
+      "lng": -8.0046922,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4277446140",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.5983539,
+      "lng": -7.0549709,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-6597555713",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.6587546,
+      "lng": -8.0894918,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-7747562348",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 55.2398279,
+      "lng": -7.1475805,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11887262573",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.2064205,
+      "lng": -6.8428339,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042110839",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.9531674,
+      "lng": -7.7095297,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042110850",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.8898952,
+      "lng": -7.7340929,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12042127186",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.8051004,
+      "lng": -7.7678567,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043238388",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.1020764,
+      "lng": -7.4648638,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12043238410",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.0988441,
+      "lng": -7.4312152,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12947375838",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.0888866,
+      "lng": -6.2594664,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-359874642",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 53.9999029,
+      "lng": -6.4161425,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-477167938",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.5357422,
+      "lng": -6.7041549,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-504744168",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 53.991683,
+      "lng": -6.8914561,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-601122865",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.5925156,
+      "lng": -5.8895248,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-627876001",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 53.9392676,
+      "lng": -6.7752274,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1085654848",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.9558147,
+      "lng": -8.3592889,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1111138235",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 53.9206305,
+      "lng": -7.5779859,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1158492938",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 53.9891191,
+      "lng": -8.0641586,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1237807509",
+      "name": "Top",
+      "town": "Northern Ireland",
+      "lat": 54.3415824,
+      "lng": -6.959221,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-851509612",
+      "name": "Top Oil Newtowncunningham Kernans Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.9981736,
+      "lng": -7.514938,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-12158256084",
+      "name": "Townhill Service Station",
+      "town": "Northern Ireland",
+      "lat": 54.8834398,
+      "lng": -6.4734261,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-380677436",
+      "name": "Umricam Filling Station",
+      "town": "Northern Ireland",
+      "lat": 55.1614833,
+      "lng": -7.4289914,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-244271648",
+      "name": "Valero",
+      "town": "Northern Ireland",
+      "lat": 54.5975133,
+      "lng": -5.8948218,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-3522408990",
+      "name": "Viking Lodge Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.8634191,
+      "lng": -5.8195873,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1587752034",
+      "name": "Walkers Filling Station",
+      "town": "Northern Ireland",
+      "lat": 54.4502309,
+      "lng": -6.7018064,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2303797038",
+      "name": "Walter Youngs",
+      "town": "Northern Ireland",
+      "lat": 54.8917548,
+      "lng": -6.2131869,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1579305900",
+      "name": "WHN Fuels",
+      "town": "Northern Ireland",
+      "lat": 55.0486305,
+      "lng": -6.9902085,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4657716417",
+      "name": "Wright's of Derrykeevan",
+      "town": "Northern Ireland",
+      "lat": 54.4667809,
+      "lng": -6.5170564,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-965090715",
+      "name": "XPress",
+      "town": "Northern Ireland",
+      "lat": 54.1855876,
+      "lng": -6.3637203,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-2375419596",
+      "name": "Asda",
+      "town": "Omagh",
+      "lat": 54.5952694,
+      "lng": -7.3119306,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10133761532",
+      "name": "Centra",
+      "town": "Omagh",
+      "lat": 54.6011505,
+      "lng": -7.2930537,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11062656881",
+      "name": "Fuel Station",
+      "town": "Omagh",
+      "lat": 54.6106826,
+      "lng": -7.3234427,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4659930133",
+      "name": "BP",
+      "town": "Portadown",
+      "lat": 54.4300558,
+      "lng": -6.4307222,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4659926386",
+      "name": "Dungannon Road Filling Station",
+      "town": "Portadown",
+      "lat": 54.4342977,
+      "lng": -6.4654541,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-4659930111",
+      "name": "Star",
+      "town": "Portadown",
+      "lat": 54.4291365,
+      "lng": -6.4478198,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1072372047",
+      "name": "Xpress 24 Hour Filling Station",
+      "town": "Portadown",
+      "lat": 54.4022389,
+      "lng": -6.4782368,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-943388466",
+      "name": "Fullans",
+      "town": "Rasharkin",
+      "lat": 54.9575511,
+      "lng": -6.4822759,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1205712828",
+      "name": "Milestone Service Station",
+      "town": "Rathfriland",
+      "lat": 54.2379433,
+      "lng": -6.1661801,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1295452237",
+      "name": "O'Neills Costcutter Stores",
+      "town": "Rosslea",
+      "lat": 54.2341383,
+      "lng": -7.2611938,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-265665011",
+      "name": "Circle K",
+      "town": "Smithborough",
+      "lat": 54.2214143,
+      "lng": -7.0985408,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-1889048457",
+      "name": "Circle K",
+      "town": "Strabane",
+      "lat": 54.8305875,
+      "lng": -7.4770439,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-825228797",
+      "name": "Fuel Station",
+      "town": "Strabane",
+      "lat": 54.8590801,
+      "lng": -7.4298616,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-11565336873",
+      "name": "Fuel Station",
+      "town": "Swanlinbar",
+      "lat": 54.1947225,
+      "lng": -7.7038904,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-way-1473850829",
+      "name": "Moneynick Service Station",
+      "town": "Toome",
+      "lat": 54.7473789,
+      "lng": -6.437642,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    },
+    {
+      "id": "osm-node-10865411491",
+      "name": "Fuel Station",
+      "town": "Warrenpoint",
+      "lat": 54.1124112,
+      "lng": -6.2587911,
+      "petrol": null,
+      "diesel": null,
+      "source": "OSM (no live price)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "fuel-prices-ni",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "update:live": "node scripts/update-live-data.mjs",
+    "update:stations": "node scripts/update-ni-stations.mjs",
+    "update:data": "npm run update:live && npm run update:stations",
+    "start": "npm run update:data && python3 -m http.server 5500"
+  }
+}
