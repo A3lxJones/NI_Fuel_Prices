@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "npm run update:data && rm -rf public && mkdir -p public && cp index.html styles.css public/ && cp -R src data public/",
     "test": "node --test tests/*.test.js",
     "update:live": "node scripts/update-live-data.mjs",
     "update:stations": "node scripts/update-ni-stations.mjs",

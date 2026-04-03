@@ -11,6 +11,7 @@ pnpm-debug.log*
 coverage/
 dist/
 build/
+public/
 
 # Environment files
 .env
